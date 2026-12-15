@@ -5,12 +5,12 @@ def mean(img, k=5):
     return cv2.blur(img, (k, k))
 
 
-def median(img, k=5):
-    return cv2.medianBlur(img, k)
-
-
 def gaussian(img, k=5):
     return cv2.GaussianBlur(img, (k, k), 0)
+
+
+def median(img, k=5):
+    return cv2.medianBlur(img, k)
 
 
 def hist_eq(img):
