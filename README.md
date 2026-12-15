@@ -50,11 +50,6 @@ The `images/` folder ships with ready-to-use test images:
 | `lowcontrast.png`| Faded image — shows off Histogram Equalization   |
 
 `lena/baboon/fruits/board/sudoku` come from OpenCV's public sample data.
-To re-download / regenerate them:
-
-```bash
-python setup_samples.py
-```
 
 ## How to use
 
@@ -74,7 +69,6 @@ python setup_samples.py
 | `noise.py`           | Salt & Pepper / Gaussian / Speckle noise         |
 | `filters.py`         | Mean / Median / Gaussian filters + Histogram EQ  |
 | `metrics.py`         | PSNR calculation                                 |
-| `setup_samples.py`   | Downloads / generates the sample images          |
 
 ## Expected results (for your report)
 
